@@ -55,6 +55,6 @@ setuptools.setup(
             'falcon_demo_mic=pvfalcondemo.falcon_demo_mic:main',
         ],
     ),
-    python_requires='>=3.9',
+    python_requires='>=3.10',
     keywords="Speaker Diarization, Speaker Identification, Voice Identification",
 )
