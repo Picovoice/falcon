@@ -222,7 +222,7 @@ public class Falcon {
     ///
     /// - Parameters:
     ///   - audioPath: Absolute path to the audio file. The supported formats are:
-    ///                `3gp (AMR)`, `FLAC`, `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV` and `WebM`.
+    ///                `FLAC`, `MP3`, `Ogg`, `WAV` and `WebM`.
     /// - Throws: FalconError
     /// - Returns: Sequence of speaker segments with their associated metadata.
     public func processFile(_ audioPath: String) throws -> ([FalconSegment]) {
@@ -267,7 +267,7 @@ public class Falcon {
     ///
     /// - Parameters:
     ///   - audioURL: URL to the audio file. The supported formats are:
-    ///              `3gp (AMR)`, `FLAC`, `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV` and `WebM`.
+    ///              `FLAC`, `MP3`, `Ogg`, `WAV` and `WebM`.
     /// - Throws: FalconError
     /// - Returns: Sequence of speaker segments with their associated metadata.
     public func processFile(_ audioURL: URL) throws -> ([FalconSegment]) {

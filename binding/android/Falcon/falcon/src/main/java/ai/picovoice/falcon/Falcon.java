@@ -126,7 +126,7 @@ public class Falcon {
      * Processes given audio data and returns diarized speaker segments.
      *
      * @param path Absolute path to the audio file. The supported formats are:
-     *             `3gp (AMR)`, `FLAC`, `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV` and `WebM`.
+     *             `FLAC`, `MP3`, `Ogg`, `WAV` and `WebM`.
      * @return FalconSegment[] object which contains the diarization results of the engine.
      * @throws FalconException if there is an error while processing the audio frame.
      */
