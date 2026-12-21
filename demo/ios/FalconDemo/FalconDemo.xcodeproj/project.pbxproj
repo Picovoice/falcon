@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -14,6 +14,7 @@
 		327698EADFD16D8F70823520 /* FalconDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327697358B823E5B2EF0FA8C /* FalconDemoApp.swift */; };
 		32769B2E1B2C5A2A897FFB10 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32769F3923C69C8C0C435CCF /* ContentView.swift */; };
 		34768C6A30D9A0730080E2CC /* Falcon in Frameworks */ = {isa = PBXBuildFile; productRef = 34768C6930D9A0730080E2CC /* Falcon */; };
+		34768C6D30D9C2940080E2CC /* Falcon in Frameworks */ = {isa = PBXBuildFile; productRef = 34768C6C30D9C2940080E2CC /* Falcon */; };
 		E1CF9E2D2CFA698C004BA9A9 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
 		E1F352F82D00D81A0069B0E6 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
 /* End PBXBuildFile section */
@@ -33,6 +34,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				34768C6A30D9A0730080E2CC /* Falcon in Frameworks */,
+				34768C6D30D9C2940080E2CC /* Falcon in Frameworks */,
 				E1CF9E2D2CFA698C004BA9A9 /* (null) in Frameworks */,
 				1EE7063E2EECCA2F00D7B1A1 /* Falcon in Frameworks */,
 				1E9C52222EE8E26600860AA4 /* Falcon in Frameworks */,
@@ -115,7 +117,7 @@
 			);
 			mainGroup = 327692BCE8C735F3534C318E;
 			packageReferences = (
-				34768C6830D9A0730080E2CC /* XCLocalSwiftPackageReference "../../../../falcon" */,
+				34768C6B30D9C2940080E2CC /* XCRemoteSwiftPackageReference "falcon" */,
 			);
 			productRefGroup = 32769B87809678D96B1C6C55 /* Products */;
 			projectDirPath = "";
@@ -356,13 +358,6 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		34768C6830D9A0730080E2CC /* XCLocalSwiftPackageReference "../../../../falcon" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../../falcon;
-		};
-/* End XCLocalSwiftPackageReference section */
-
 /* Begin XCRemoteSwiftPackageReference section */
 		1EE7063C2EECCA2F00D7B1A1 /* XCRemoteSwiftPackageReference "falcon" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -370,6 +365,14 @@
 			requirement = {
 				kind = exactVersion;
 				version = 2.0.0;
+			};
+		};
+		34768C6B30D9C2940080E2CC /* XCRemoteSwiftPackageReference "falcon" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/picovoice/falcon";
+			requirement = {
+				kind = exactVersion;
+				version = 2.1.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -386,6 +389,11 @@
 		};
 		34768C6930D9A0730080E2CC /* Falcon */ = {
 			isa = XCSwiftPackageProductDependency;
+			productName = Falcon;
+		};
+		34768C6C30D9C2940080E2CC /* Falcon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 34768C6B30D9C2940080E2CC /* XCRemoteSwiftPackageReference "falcon" */;
 			productName = Falcon;
 		};
 /* End XCSwiftPackageProductDependency section */
