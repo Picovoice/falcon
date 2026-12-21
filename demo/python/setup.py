@@ -31,7 +31,7 @@ with open(os.path.join(os.path.dirname(__file__), "requirements.txt"), "r") as f
 
 setuptools.setup(
     name="pvfalcondemo",
-    version="2.0.1",
+    version="2.1.0",
     author="Picovoice",
     author_email="hello@picovoice.ai",
     description="Falcon Speaker Diarization engine demos",
@@ -55,6 +55,6 @@ setuptools.setup(
             'falcon_demo_mic=pvfalcondemo.falcon_demo_mic:main',
         ],
     ),
-    python_requires='>=3.9',
+    python_requires='>=3.10',
     keywords="Speaker Diarization, Speaker Identification, Voice Identification",
 )
