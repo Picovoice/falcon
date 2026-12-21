@@ -45,6 +45,9 @@
     "**/proguard-rules.pro",
 
     // wasm
-    "**/lib/wasm/**/*.js"
+    "**/lib/wasm/**/*.js",
+
+    "NOTICE",
+    "LICENSE"
   ]
 }
