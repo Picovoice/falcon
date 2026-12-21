@@ -101,10 +101,10 @@
   resolved "https://registry.yarnpkg.com/@humanwhocodes/retry/-/retry-0.4.3.tgz#c2b9d2e374ee62c586d3adbea87199b1d7a7a6ba"
   integrity sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==
 
-"@picovoice/falcon-web@2.0.2":
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/@picovoice/falcon-web/-/falcon-web-2.0.2.tgz#dc44882a3615d9e89f3e11ec00ba071386c60034"
-  integrity sha512-f59ICxIFhIn3valahCFtVCQG8U5gq8W1h31HCTGbR9ajwmzkSGalFWDfa8v5qkCMNlNmPk2NzZb/kf31eXZb/A==
+"@picovoice/falcon-web@2.1.0":
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/falcon-web/-/falcon-web-2.1.0.tgz#3141a93b10919eac06cff70a58989d16100f3582"
+  integrity sha512-+ed67OVqej0xuv2ccwA+AFhFg+OpoTJXJLBC2o1SrMPYf371fFy1Iq6a6RI/T6XkgBoPHtcYL0d1wJ8XNiw8og==
   dependencies:
     "@picovoice/web-utils" "=1.4.3"
 
