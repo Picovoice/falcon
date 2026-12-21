@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -13,8 +13,9 @@
 		3276967434C9CEBD0AF09237 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 327694975368499C3B7946DD /* Assets.xcassets */; };
 		327698EADFD16D8F70823520 /* FalconDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327697358B823E5B2EF0FA8C /* FalconDemoApp.swift */; };
 		32769B2E1B2C5A2A897FFB10 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32769F3923C69C8C0C435CCF /* ContentView.swift */; };
-		E1CF9E2D2CFA698C004BA9A9 /* Falcon in Frameworks */ = {isa = PBXBuildFile; productRef = E1CF9E2C2CFA698C004BA9A9 /* Falcon */; };
-		E1F352F82D00D81A0069B0E6 /* Falcon in Frameworks */ = {isa = PBXBuildFile; productRef = E1F352F72D00D81A0069B0E6 /* Falcon */; };
+		34768C6A30D9A0730080E2CC /* Falcon in Frameworks */ = {isa = PBXBuildFile; productRef = 34768C6930D9A0730080E2CC /* Falcon */; };
+		E1CF9E2D2CFA698C004BA9A9 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		E1F352F82D00D81A0069B0E6 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,10 +32,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E1CF9E2D2CFA698C004BA9A9 /* Falcon in Frameworks */,
+				34768C6A30D9A0730080E2CC /* Falcon in Frameworks */,
+				E1CF9E2D2CFA698C004BA9A9 /* (null) in Frameworks */,
 				1EE7063E2EECCA2F00D7B1A1 /* Falcon in Frameworks */,
 				1E9C52222EE8E26600860AA4 /* Falcon in Frameworks */,
-				E1F352F82D00D81A0069B0E6 /* Falcon in Frameworks */,
+				E1F352F82D00D81A0069B0E6 /* (null) in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -113,7 +115,7 @@
 			);
 			mainGroup = 327692BCE8C735F3534C318E;
 			packageReferences = (
-				1EE7063C2EECCA2F00D7B1A1 /* XCRemoteSwiftPackageReference "falcon" */,
+				34768C6830D9A0730080E2CC /* XCLocalSwiftPackageReference "../../../../falcon" */,
 			);
 			productRefGroup = 32769B87809678D96B1C6C55 /* Products */;
 			projectDirPath = "";
@@ -354,6 +356,13 @@
 		};
 /* End XCConfigurationList section */
 
+/* Begin XCLocalSwiftPackageReference section */
+		34768C6830D9A0730080E2CC /* XCLocalSwiftPackageReference "../../../../falcon" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../falcon;
+		};
+/* End XCLocalSwiftPackageReference section */
+
 /* Begin XCRemoteSwiftPackageReference section */
 		1EE7063C2EECCA2F00D7B1A1 /* XCRemoteSwiftPackageReference "falcon" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -373,6 +382,10 @@
 		1EE7063D2EECCA2F00D7B1A1 /* Falcon */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 1EE7063C2EECCA2F00D7B1A1 /* XCRemoteSwiftPackageReference "falcon" */;
+			productName = Falcon;
+		};
+		34768C6930D9A0730080E2CC /* Falcon */ = {
+			isa = XCSwiftPackageProductDependency;
 			productName = Falcon;
 		};
 /* End XCSwiftPackageProductDependency section */
