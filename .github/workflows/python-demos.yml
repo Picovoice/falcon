@@ -43,7 +43,10 @@ jobs:
       # ************** REMOVE AFTER RELEASE ********************
       - name: Build binding
         run: |
-          pip install wheel && cd ../../binding/python && python setup.py sdist bdist_wheel && pip install dist/pvfalcon-2.1.0-py3-none-any.whl
+          pip install setuptools wheel
+          cd ../../binding/python
+          python setup.py sdist bdist_wheel
+          pip install dist/pvfalcon-2.1.0-py3-none-any.whl --force-reinstall
       # ********************************************************
 
       - name: Install dependencies
@@ -91,7 +94,10 @@ jobs:
       # ************** REMOVE AFTER RELEASE ********************
       - name: Build binding
         run: |
-          pip3 uninstall -y pvfalcon && pip install wheel && cd ../../binding/python && python setup.py sdist bdist_wheel && pip install dist/pvfalcon-2.1.0-py3-none-any.whl
+          pip3 install setuptools wheel
+          cd ../../binding/python
+          python setup.py sdist bdist_wheel
+          pip install dist/pvfalcon-2.1.0-py3-none-any.whl --force-reinstall
       # ********************************************************
 
       - name: Install dependencies
