@@ -306,6 +306,10 @@ For more details, see the [Android SDK](./binding/android/README.md).
 
 ## Releases
 
+### v3.0.0 - December 21st, 2026
+
+ - Bug fixes
+
 ### v2.0.0 - December 9th, 2025
 
  - Improved engine performance
